@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://sally1913105.github.io/sally1913105/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css?v=notes-hero">
+  <link rel="stylesheet" href="assets/styles.css?v=note-figures">
 </head>
 <body class="notes-home">
   <a class="skip" href="#main">Skip to content</a>
@@ -26,21 +26,28 @@
   </header>
 
   <main id="main" class="container" tabindex="-1">
-    <div class="notes-hero">
-      <h1 class="notes-title">Research notes on robotics and LLMs</h1>
-      <img src="assets/research-notes-robot-arm.webp" width="1200" height="800" alt="">
-    </div>
+    <h1 class="notes-title">Research notes on robotics and LLMs</h1>
 
     <section id="robotics" class="note-topic" aria-labelledby="robotics-title">
       <h2 id="robotics-title">Robotics</h2>
       <ul class="note-list">
         <li>
-          <h3><a href="robotics/robot-data/">Robot Data</a></h3>
-          <p>How teleoperation, human video, simulation, and deployment supply training data.</p>
+          <a class="note-preview" href="robotics/robot-data/" aria-labelledby="robot-data-title">
+            <div class="note-preview-copy">
+              <h3 id="robot-data-title">Robot Data</h3>
+              <p>How teleoperation, human video, simulation, and deployment supply training data.</p>
+            </div>
+            <img src="assets/robot-data-overview.svg" width="800" height="540" alt="Dataset sizes and recorded signals across seven sources of data for robot learning.">
+          </a>
         </li>
         <li>
-          <h3><a href="https://sally1913105.github.io/robot-foundation-models/">From Demonstrations to Agents</a></h3>
-          <p>A reading guide to robot foundation models, from imitation learning to world models, planning, and recovery.</p>
+          <a class="note-preview" href="https://sally1913105.github.io/robot-foundation-models/" aria-labelledby="foundation-models-title">
+            <div class="note-preview-copy">
+              <h3 id="foundation-models-title">From Demonstrations to Agents</h3>
+              <p>A reading guide to robot foundation models, from imitation learning to world models, planning, and recovery.</p>
+            </div>
+            <img src="assets/robot-foundation-models-overview.svg" width="760" height="528" alt="A reference robot system showing how a reasoning agent, policy model, and controller connect to training data, experience, and evaluation.">
+          </a>
         </li>
       </ul>
     </section>
