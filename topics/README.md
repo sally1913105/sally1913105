@@ -1,14 +1,8 @@
-# Topics · 研究专题
+# Research topics
 
-[返回 GitHub 主页](https://github.com/sally1913105)
+Read the collections on the [research website](https://sally1913105.github.io/sally1913105/):
 
-这里按研究问题组织导读与笔记。每个专题提供方向概览和阅读入口；单篇笔记记录一个具体问题、方法比较或实验。
+- [Robotics & embodied intelligence](https://sally1913105.github.io/sally1913105/robotics/)
+- [LLMs & agents](https://sally1913105.github.io/sally1913105/llm-agents/) — in preparation.
 
-| 专题 | 研究重点 | 当前内容 |
-| --- | --- | --- |
-| [机器人与具身智能](robotics/README.md) | 从感知、空间理解到动作学习与可靠执行 | 已有机器人基础模型综合导读，独立笔记逐步补充 |
-| [大模型与智能体](llm-agents/README.md) | 从模型能力、后训练到推理与工具使用 | 已建立研究问题目录，文章待补充 |
-
-跨专题的内容只维护一份正文，在相关专题中分别链接。例如，多模态模型的空间理解可以同时关联机器人与大模型专题。
-
-撰写新笔记时，可参考[笔记模板与整理方式](../templates/README.md)。
+[Writing guide](../templates/README.md)

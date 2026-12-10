@@ -1,29 +1,22 @@
-# 笔记标题
+# Article title
 
-- 日期：YYYY-MM-DD
-- 专题：机器人与具身智能 / 大模型与智能体（选择适用项）
-- 类型：论文阅读 / 方法比较 / 实验记录 / 研究想法（选择适用项）
-- 标签：按内容填写
+- Date: YYYY-MM-DD
+- Topic: Robotics & embodied intelligence / LLMs & agents
+- Summary: One sentence explaining the question and main takeaway.
+- URL: Choose a stable article path.
 
-## 问题与结论
+## Key points
 
-这篇笔记回答什么问题？目前最重要的结论是什么？
+State the main conclusions briefly.
 
-## 方法与证据
+## Method and evidence
 
-方法如何工作？关键实验或观察是什么？
+Explain how the method works and what supports the conclusions. Include relevant conditions, limitations, and public source links.
 
-记录必要的任务、数据、基线和评估条件，并说明证据的局限。明确区分论文报告的结果与自己的实验结果。实验记录还应保留关键配置、运行环境和可复现步骤。
+## Interpretation and open questions
 
-## 我的理解
+Separate reported results from your own observations and hypotheses. Identify the next useful comparison or experiment.
 
-哪些地方值得借鉴？与已有方法有什么联系或区别？哪些判断仍是假设？
+## Sources and related reading
 
-## 下一步
-
-最值得进一步阅读或验证的一个问题是什么？
-
-## 参考与相关笔记
-
-- 原始论文、代码或数据来源
-- 与本篇相关的已有笔记
+Link to original papers, code, data, and related notes. Include a link back to the topic when publishing the webpage.

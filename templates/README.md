@@ -1,17 +1,10 @@
-# 笔记模板与整理方式
+# Writing and maintenance
 
-[返回专题目录](../topics/README.md) · [研究笔记模板](research-note.md)
+Published pages are static HTML in `docs/`. No build is required. Use the [note template](research-note.md) to draft an article, then adapt it to an existing article page.
 
-## 新增一篇笔记
+1. Keep each article at a fixed URL, such as `docs/robotics/robot-data/index.html` → `/sally1913105/robotics/robot-data/`.
+2. Give the reader a clear title, short summary, publication or update date, and a link back to the topic.
+3. Support claims with public citations. Distinguish reported results, personal observations, and open questions.
+4. Add the article to its topic page. Cross-link the same page from other topics when relevant; maintain one copy.
 
-1. 复制研究笔记模板，在所属专题下创建文章。例如，机器人笔记放在 `topics/robotics/notes/action-chunking.md`，大模型笔记放在 `topics/llm-agents/notes/context-management.md`。这些是路径示例，创建第一篇笔记时再建立 `notes` 目录。
-2. 围绕一个具体问题撰写正文，保留原始论文、代码或数据来源。模板中的小节可以按内容删减。
-3. 在所属专题的 `README.md`「研究笔记」部分添加标题、日期、一句话说明和相对链接，例如 `notes/action-chunking.md`。
-4. 如果文章涉及另一个专题，在那个专题中链接同一份正文，不重复复制内容。
-
-## 保持链接稳定
-
-- 文件名使用简短、稳定的英文主题名；中文标题写在正文中。
-- 日期放在文章元信息中。修订时可补充更新日期，尽量保留原文件路径。
-- 个人网站可以链接到 GitHub 上的专题目录或具体文章，不必复制正文。
-- 将论文报告的结果、自己的实验观察和尚未验证的想法写清楚，便于后续回看。
+Keep the profile README and topic links pointing to rendered webpages. Personal websites can link to the same stable URLs.

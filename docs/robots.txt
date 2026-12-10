@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sally1913105.github.io/sally1913105/sitemap.xml
