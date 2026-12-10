@@ -29,9 +29,26 @@
   color: #fff;
 }
 
-.notes-title {
-  margin: 0;
+.notes-hero {
+  display: grid;
+  grid-template-areas: "image title";
+  grid-template-columns: min(32%, 320px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4.4vw, 52px);
   padding: clamp(38px, 5vw, 68px) 0 clamp(28px, 4vw, 48px);
+}
+
+.notes-hero img {
+  grid-area: image;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.notes-title {
+  grid-area: title;
+  margin: 0;
   color: var(--ink);
   font-size: clamp(34px, 5.4vw, 56px);
   font-weight: 400;
@@ -112,6 +129,16 @@
 }
 
 @media (max-width: 600px) {
+  .notes-hero {
+    grid-template-areas: "title" "image";
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .notes-hero img {
+    aspect-ratio: 17 / 10;
+    object-fit: cover;
+  }
+
   .note-topic {
     padding: 20px 0 24px;
   }
