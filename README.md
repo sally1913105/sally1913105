@@ -1,15 +1,10 @@
-## Research notes
+## [Research notes](https://sally1913105.github.io/sally1913105/index.html)
 
-Reading notes and research perspectives on robot learning, large models, and agents.
-
-### Topics
-
-- [Robotics & embodied intelligence](https://sally1913105.github.io/sally1913105/robotics/)
-- [LLMs & agents](https://sally1913105.github.io/sally1913105/llm-agents/) — collection in preparation.
-
-### Featured reading
+### Robotics
 
 - [Robot Data](https://sally1913105.github.io/sally1913105/robotics/robot-data/)
-- [From Demonstrations to Agents](https://sally1913105.github.io/robot-foundation-models/) — a reading guide to robot foundation models.
+- [From Demonstrations to Agents](https://sally1913105.github.io/robot-foundation-models/)
 
-[All research notes](https://sally1913105.github.io/sally1913105/) · [Personal website](https://sally1913105.github.io/)
+### LLMs & agents
+
+Notes in preparation.
